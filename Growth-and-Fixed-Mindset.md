@@ -1,21 +1,21 @@
 #Growth Mindset
--- Students believe that there abilities can be developed.  
+* Students believe that there abilities can be developed.  
 
--- Wrong answers challenge the brain which in part create stronger neurons.   
+* Wrong answers challenge the brain which in part create stronger neurons.   
 
--- Anything can be learned. 
+* Anything can be learned. 
 
 ##Fixed Mindset  
--- Students feel they have a limit to there learning.  
+* Students feel they have a limit to there learning.  
 
--- Giving up easily.
+* Giving up easily.
 
--- A desire to look smart instead of the desire to learn.
+* A desire to look smart instead of the desire to learn.
 
 ###How I relate to both  
 
---As a teenager in math class I always had a fixed mindset of my math capabilities. 
+*As a teenager in math class I always had a fixed mindset of my math capabilities. 
 
---Didn't really like challenges and always looked for the easier way of doing things.
+*Didn't really like challenges and always looked for the easier way of doing things.
 
---With a new way of thinking & learning I accepted the challenge and noticed improvements in my learning.
+*With a new way of thinking & learning I accepted the challenge and noticed improvements in my learning.
