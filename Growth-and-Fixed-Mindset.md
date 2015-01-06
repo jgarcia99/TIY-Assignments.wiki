@@ -14,11 +14,11 @@
 
 ###How I relate to both  
 
-*As a teenager in math class I always had a fixed mindset of my math capabilities. 
+* As a teenager in math class I always had a fixed mindset of my math capabilities. 
 
-*Didn't really like challenges and always looked for the easier way of doing things.
+* Didn't really like challenges and always looked for the easier way of doing things.
 
-*With a new way of thinking & learning I accepted the challenge and noticed improvements in my learning.
+* With a new way of thinking & learning I accepted the challenge and noticed improvements in my learning.
 
 A. Introduction to difference between Fixed mindset to growth mindset
 
