@@ -19,3 +19,13 @@
 *Didn't really like challenges and always looked for the easier way of doing things.
 
 *With a new way of thinking & learning I accepted the challenge and noticed improvements in my learning.
+
+A. Introduction to difference between Fixed mindset to growth mindset
+
+ I.Fixed mindset characteristics 
+
+II. Growth mindset characteristics
+
+III. How I relate to both.
+
+B. Conclusion 
